@@ -1,0 +1,10 @@
+--[[impulse.Skills.Define("craft", "Crafting & Repair")
+impulse.Skills.Define("strength", "Strength (Melee)")
+impulse.Skills.Define("lockpick", "Lockpicking")
+impulse.Skills.Define("scrapping", "Scrapping")
+impulse.Skills.Define("medical", "Medical")
+impulse.Skills.Define("hunting", "Hunting")
+impulse.Skills.Define("fishing", "Fishing")
+impulse.Skills.Define("metabolism", "Metabolism")
+impulse.Skills.Define("reading", "Reading & Writing")
+]]

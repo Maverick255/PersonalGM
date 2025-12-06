@@ -1,0 +1,6 @@
+"impulse-hl2rp"
+{
+	"base"		"impulse"
+	"title"		"impulse: Half Life 2 Roleplay"
+	"author"	"2igames"
+}
